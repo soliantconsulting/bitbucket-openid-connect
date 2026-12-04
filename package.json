@@ -21,27 +21,21 @@
     "check": "biome check . --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "1.9.4",
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
-    "@tsconfig/node22": "^22.0.2",
-    "@types/node": "^22.18.1",
-    "lefthook": "^1.12.4",
-    "typescript": "^5.9.2"
+    "@biomejs/biome": "2.6.10",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@tsconfig/node24": "^24.0.6",
+    "@types/node": "^24.19.4",
+    "lefthook": "^2.2.4",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@aws-cdk/toolkit-lib": "^1.8.0",
-    "@aws-sdk/client-cloudformation": "^3.883.0",
-    "aws-cdk": "^2.1029.0",
-    "aws-cdk-lib": "^2.214.0",
-    "commander": "^13.1.0",
-    "constructs": "^10.4.2"
+    "@aws-cdk/toolkit-lib": "^1.46.2",
+    "@aws-sdk/client-cloudformation": "^3.1184.0",
+    "aws-cdk": "^2.1149.0",
+    "aws-cdk-lib": "^2.278.0",
+    "commander": "^15.1.0",
+    "constructs": "^10.8.1"
   },
-  "packageManager": "pnpm@10.6.5+sha512.cdf928fca20832cd59ec53826492b7dc25dc524d4370b6b4adbf65803d32efaa6c1c88147c0ae4e8d579a6c9eec715757b50d4fa35eea179d868eada4ed043af",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "@biomejs/biome",
-      "lefthook"
-    ]
-  }
+  "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96"
 }
