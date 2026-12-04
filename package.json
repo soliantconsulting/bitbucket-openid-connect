@@ -26,16 +26,16 @@
     "@commitlint/config-conventional": "^19.8.1",
     "@tsconfig/node24": "^24.0.6",
     "@types/node": "^24.19.4",
-    "lefthook": "^1.12.4",
+    "lefthook": "^1.13.6",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@aws-cdk/toolkit-lib": "^1.8.0",
-    "@aws-sdk/client-cloudformation": "^3.883.0",
-    "aws-cdk": "^2.1029.0",
-    "aws-cdk-lib": "^2.214.0",
+    "@aws-cdk/toolkit-lib": "^1.46.2",
+    "@aws-sdk/client-cloudformation": "^3.1184.0",
+    "aws-cdk": "^2.1149.0",
+    "aws-cdk-lib": "^2.278.0",
     "commander": "^15.1.0",
-    "constructs": "^10.4.2"
+    "constructs": "^10.8.1"
   },
   "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96"
 }
