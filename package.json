@@ -27,7 +27,7 @@
     "@tsconfig/node22": "^22.0.2",
     "@types/node": "^22.18.1",
     "lefthook": "^1.12.4",
-    "typescript": "^5.9.2"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "@aws-cdk/toolkit-lib": "^1.8.0",
