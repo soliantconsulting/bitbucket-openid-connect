@@ -1,3 +1,10 @@
+## [1.4.2](https://github.com/soliantconsulting/bitbucket-openid-connect/compare/v1.4.1...v1.4.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **CNAT-84:** update AWS CDK and refresh dependencies ([f7b0a74](https://github.com/soliantconsulting/bitbucket-openid-connect/commit/f7b0a74bde3e73d88f94773532caa42af8341ffb))
+
 ## [1.4.1](https://github.com/soliantconsulting/bitbucket-openid-connect/compare/v1.4.0...v1.4.1) (2025-10-22)
 
 
